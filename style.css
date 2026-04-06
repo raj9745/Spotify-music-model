@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+body{
+    background-color:antiquewhite;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+nav{
+    font-family: 'ubuntu',sans-serif;
+      
+}
+nav ul{
+    display:flex;
+    align-items:center;
+    list-style-type:none;
+    height:65px;
+    background-color:rgb(25, 25, 25);
+    color:white;
+}
+
+nav ul li{
+    padding:0 12px;
+}
+
+.brand-logo img{
+   width:45px;
+   padding: 0 9px;
+
+}
+.brand-logo{
+    display:flex;
+    align-items:center;
+    font-weight:bold;
+    font-size:1.3rem;
+}
+.container{
+    min-height:75vh;
+    background-color:black;
+    color:white;
+    font-family: 'Varela Round', sans-serif;
+    width:70%;
+    margin:20px auto;
+    display:flex;
+    border-radius:11px;
+    padding:20px;
+    font-size:1rem;
+    background-image:url('bg.jpg');
+    background-size:cover;
+}
+.songList h1{
+    font-size:1.5rem;
+    font-weight:700;
+}
+.songItems-container{
+    margin-top:15px;
+    padding:0 12px;
+}
+.songItem {
+    height:50px;
+    width:130%;
+    display:flex;
+    align-items:center;
+    background-color:#ffffff;
+    color:black;
+    margin:12px 0;
+    justify-content:space-between;
+     border-radius:30px
+}
+.songItem img{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    margin: 10px 8px;
+    background-color:rgb(25, 25, 25);
+    
+    
+}
+.songItem span{
+    font-size:1.2rem;
+    font-weight:700
+}
+.timestamp{
+    font-size:1.5rem;
+    margin:12px;
+}
+.timestamp i{
+    cursor : pointer;
+}
+.bottom{
+    position:sticky;
+    height:120px;
+    background-color:rgb(25, 25, 25);
+    color:white;
+    bottom:0;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    flex-direction:column;
+}
+
+#myProgressBar{
+    width:80%;
+    cursor:pointer;
+}
+.icons{
+    color:white;
+    font-size:0.5rem;
+    margin:12px;
+    
+}
+.icons i {
+cursor:pointer;
+}
+.songinfo{
+    position:absolute;
+    left:7vw;
+    height:30px;
+    font-size: 1.2rem;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:6px 12px;
+    
+    color:rgb(252, 252, 252);
+  font-family: 'varela Round', sans-serif;
+    margin-top:12px;
+}
+.songinfo img{
+        width:28px;
+        height:28px;
+        object-fit:contain;
+        opacity:0;
+        transition:opacity 0.3s ease;
+}
